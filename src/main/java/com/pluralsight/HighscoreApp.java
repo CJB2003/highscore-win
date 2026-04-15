@@ -17,9 +17,11 @@ public class HighscoreApp {
         String[] names = teams[0].split(":");
         String[] scores = teams[1].split(":");
 
+        //assigned index names to variables to separate team names
         String team1 = names[0];
         String team2 = names[1];
 
+        //converted string values to int values
         int score1 = Integer.parseInt(scores[0]);
         int score2 = Integer.parseInt(scores[1]);
 
